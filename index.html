@@ -1,10 +1,10 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Arnel Escobio — Freelance CAD drafting, SketchUp modeling and technical drawing services.">
-    <title>D2 Design Co. | Arnel Escobio</title>
+    <title>Arnel Escobio | Drafting Portfolio</title>
     <link rel="stylesheet" href="style.css">
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 </head>
@@ -12,9 +12,8 @@
 
 <header>
     <div class="container">
-        <a href="#home" class="logo">D2 DESIGN CO.</a>
-        <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
-        <nav id="navigation">
+        <a class="logo" href="#home">D2 DESIGN CO.</a>
+        <nav>
             <a href="#home">Home</a>
             <a href="#about">About</a>
             <a href="#services">Services</a>
@@ -27,12 +26,13 @@
 
 <section id="home" class="hero">
     <div class="hero-content">
-        <span>FREELANCE DRAFTING SERVICES</span>
+        <span class="eyebrow">ARNEL ESCOBIO | FREELANCE DRAFTSMAN</span>
         <h1>Precision in Every Drawing.</h1>
-        <p>Architectural Drafting, Technical Documentation & 3D Visualization.</p>
-        <div class="hero-buttons">
-            <a href="#projects" class="btn">Explore My Work</a>
-            <a href="#contact" class="btn-outline">Get a Quote</a>
+        <p>Architectural Drafting, Technical Drawings,
+        Furniture Detailing and 3D Visualization.</p>
+        <div class="buttons">
+            <a href="#projects" class="btn">View Portfolio</a>
+            <a href="#contact" class="btn-outline">Inquire Now</a>
         </div>
     </div>
 </section>
@@ -40,22 +40,23 @@
 <section id="about">
     <div class="section-title">
         <span>ABOUT ME</span>
-        <h2>From Concepts to Detailed Drawings.</h2>
+        <h2>Turning Concepts Into Drawings</h2>
     </div>
     <div class="about-grid">
         <div>
             <h3>Hi, I'm Arnel Escobio.</h3>
-            <p>A freelance CAD draftsman based in Batangas, Philippines, providing drafting and visualization support for residential, commercial and interior projects.</p>
-            <p>I focus on accurate drawings, clear technical documentation, reliable communication and professional presentation.</p>
+            <p>I provide freelance CAD drafting and 3D modeling
+            services for residential, commercial and institutional
+            projects.</p>
+            <p>My work focuses on accurate technical documentation,
+            clear detailing and professional drawing presentation.</p>
         </div>
-        <div class="about-card">
+        <div class="panel">
             <h3>Software & Tools</h3>
-            <ul>
-                <li>AutoCAD</li>
-                <li>SketchUp</li>
-                <li>D5 Render</li>
-                <li>Adobe Photoshop</li>
-            </ul>
+            <p>AutoCAD</p>
+            <p>SketchUp</p>
+            <p>D5 Render</p>
+            <p>Adobe Photoshop</p>
         </div>
     </div>
 </section>
@@ -66,36 +67,30 @@
         <h2>Drafting Services</h2>
     </div>
     <div class="services-grid">
-        <div class="service-card">
-            <span>01</span>
-            <h3>Architectural Drafting</h3>
-            <p>Floor plans, elevations, sections and technical documentation.</p>
-        </div>
-        <div class="service-card">
-            <span>02</span>
-            <h3>CAD Drawing Revisions</h3>
-            <p>Drawing updates, layout revisions and as-built documentation.</p>
-        </div>
-        <div class="service-card">
-            <span>03</span>
+        <article class="panel">
+            <h3>AutoCAD Drafting</h3>
+            <p>Floor plans, elevations, sections and technical drawings.</p>
+        </article>
+        <article class="panel">
+            <h3>3D Modeling</h3>
+            <p>SketchUp modeling and architectural visualization.</p>
+        </article>
+        <article class="panel">
             <h3>Furniture Detailing</h3>
-            <p>Millwork, reception desks, furniture and shop drawings.</p>
-        </div>
-        <div class="service-card">
-            <span>04</span>
-            <h3>SketchUp Modeling</h3>
-            <p>Residential, commercial and interior 3D models.</p>
-        </div>
-        <div class="service-card">
-            <span>05</span>
+            <p>Millwork, furniture details and shop drawings.</p>
+        </article>
+        <article class="panel">
             <h3>PDF to CAD</h3>
-            <p>Conversion of existing drawings and sketches into editable DWG files.</p>
-        </div>
-        <div class="service-card">
-            <span>06</span>
-            <h3>Technical Drafting</h3>
-            <p>Structural and electrical drafting based on supplied design information.</p>
-        </div>
+            <p>Conversion of existing drawings into editable DWG files.</p>
+        </article>
+        <article class="panel">
+            <h3>As-Built Drafting</h3>
+            <p>Documentation and updating of existing building plans.</p>
+        </article>
+        <article class="panel">
+            <h3>CAD Revisions</h3>
+            <p>Drawing modifications and technical drafting support.</p>
+        </article>
     </div>
 </section>
 
@@ -106,91 +101,75 @@
         <p>A collection of drafting and visualization projects.</p>
     </div>
 
-    <div class="project-filters">
+    <div class="filters">
         <button class="filter active" data-filter="all">All</button>
-        <button class="filter" data-filter="drafting">CAD Drafting</button>
+        <button class="filter" data-filter="cad">CAD Drafting</button>
         <button class="filter" data-filter="furniture">Furniture</button>
         <button class="filter" data-filter="3d">3D Modeling</button>
     </div>
 
-    <div class="project-grid">
-
-        <article class="project" data-category="furniture">
-            <a href="1.png" target="_blank" rel="noopener">
-                <img src="1.png" alt="Furniture millwork drawings" loading="lazy">
-            </a>
-            <div class="project-text">
-                <span>FURNITURE DETAILING</span>
-                <h3>Custom Furniture & Millwork</h3>
-                <p>Detailed plans, elevations, sections and material annotations.</p>
-            </div>
-        </article>
-
-        <article class="project" data-category="drafting">
-            <a href="Screenshot 2026-06-26 072120.png" target="_blank" rel="noopener">
-                <img src="Screenshot 2026-06-26 072120.png" alt="AutoCAD drafting workspace" loading="lazy">
-            </a>
-            <div class="project-text">
-                <span>CAD DRAFTING</span>
-                <h3>Technical Drawing Workflow</h3>
-                <p>AutoCAD drafting and technical drawing preparation.</p>
-            </div>
-        </article>
-
-        <article class="project" data-category="3d">
-            <a href="Screenshot 2026-06-26 094135.png" target="_blank" rel="noopener">
-                <img src="Screenshot 2026-06-26 094135.png" alt="SketchUp model" loading="lazy">
-            </a>
-            <div class="project-text">
-                <span>3D VISUALIZATION</span>
-                <h3>SketchUp Concept Modeling</h3>
-                <p>Three-dimensional models for architectural presentation.</p>
-            </div>
-        </article>
-
-        <!-- ADD NEW PROJECTS HERE -->
-
-    </div>
+    <div id="project-grid" class="project-grid"></div>
+    <noscript>Please enable JavaScript to view the project gallery.</noscript>
 </section>
 
 <section id="reviews">
     <div class="section-title">
         <span>CLIENT TRUST</span>
-        <h2>Real Projects. Real Transactions.</h2>
-        <p>Explore documented client transactions, project confirmations and feedback.</p>
-    </div>
-
-    <div class="review-box">
-        <h3>Client Reviews & Proof of Transactions</h3>
-        <p>View previous client engagements and payment confirmations on my dedicated client reviews website.</p>
-        <a href="https://sites.google.com/view/arnel-drafting-reviews/home"
-           target="_blank" rel="noopener" class="btn">
-            View Client Reviews
-        </a>
+        <h2>Client Reviews & Transactions</h2>
+        <p>Explore previous client engagements and project confirmations.</p>
+        <div class="buttons">
+            <a class="btn"
+            href="https://sites.google.com/view/arnel-drafting-reviews/home"
+            target="_blank" rel="noopener noreferrer">
+                View Client Reviews
+            </a>
+        </div>
     </div>
 </section>
 
 <section id="contact">
-    <div class="contact-box">
-        <span>AVAILABLE FOR FREELANCE WORK</span>
-        <h2>Let's Work Together.</h2>
-        <p>Have a project in mind? Send your project requirements, reference drawings and preferred deadline for a quotation.</p>
-        <div class="contact-buttons">
-            <a href="mailto:arnelescobio122@gmail.com" class="btn">Request a Quotation</a>
+    <div class="section-title">
+        <span>GET IN TOUCH</span>
+        <h2>Let's Work Together</h2>
+        <p>Available for freelance drafting and 3D modeling projects.</p>
+        <div class="buttons">
+            <a href="mailto:arnelescobio122@gmail.com" class="btn">
+                Email Me
+            </a>
             <a href="https://sites.google.com/view/arnel-drafting-reviews/home"
-               target="_blank" rel="noopener" class="btn-outline">Client Reviews</a>
+               class="btn-outline">
+                Reviews & Inquiries
+            </a>
         </div>
-        <p class="location">Based in Batangas, Philippines | Available for remote projects</p>
     </div>
 </section>
 
 <footer>
-    <h2>D2 DESIGN CO.</h2>
+    <h3>D2 DESIGN CO.</h3>
     <p>Architectural Drafting • Technical Drawings • 3D Visualization</p>
     <p>© 2026 Arnel Escobio. All Rights Reserved.</p>
 </footer>
 
+<dialog id="gallery" aria-labelledby="gallery-title">
+    <div class="gallery-header">
+        <h3 id="gallery-title"></h3>
+        <button id="close-gallery" aria-label="Close gallery">✕</button>
+    </div>
+
+    <div class="gallery-body">
+        <img id="gallery-image" alt="Project drawing">
+    </div>
+
+    <div class="gallery-controls">
+        <button id="prev-image">❮ Previous</button>
+        <span id="image-counter"></span>
+        <button id="next-image">Next ❯</button>
+    </div>
+
+    <a id="original-image" target="_blank"
+       rel="noopener noreferrer">Open Full Resolution ↗</a>
+</dialog>
+
 <script src="script.js"></script>
 </body>
 </html>
-<!-- Website updated December 15, 2026 -->
