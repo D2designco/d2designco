@@ -1,24 +1,38 @@
-// Smooth scroll for buttons
-function scrollProjects() {
-    const section = document.getElementById("projects");
-    if (section) {
-        section.scrollIntoView({
-            behavior: "smooth"
-        });
-    }
-}
 
-// Scroll animation
-const observer = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-        if (entry.isIntersecting) {
-            entry.target.classList.add("show");
-        }
-    });
-}, {
-    threshold: 0.15
+const menuToggle = document.querySelector(".menu-toggle");
+const navigation = document.querySelector("#navigation");
+
+menuToggle.addEventListener("click", () => {
+    const isOpen = navigation.classList.toggle("open");
+    menuToggle.setAttribute("aria-expanded", isOpen);
+    menuToggle.textContent = isOpen ? "✕" : "☰";
 });
 
-document.querySelectorAll(".project, .service-card, .about-card").forEach(el => {
-    observer.observe(el);
+document.querySelectorAll("nav a").forEach(link => {
+    link.addEventListener("click", () => {
+        navigation.classList.remove("open");
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.textContent = "☰";
+    });
+});
+
+const filters = document.querySelectorAll(".filter");
+const projects = document.querySelectorAll(".project");
+
+filters.forEach(button => {
+    button.addEventListener("click", () => {
+        filters.forEach(item => {
+            item.classList.remove("active");
+        });
+
+        button.classList.add("active");
+
+        const category = button.dataset.filter;
+
+        projects.forEach(project => {
+            project.hidden =
+                category !== "all" &&
+                project.dataset.category !== category;
+        });
+    });
 });
