@@ -1,19 +1,18 @@
 
 const projects = [
-    
 {
     title: "Modern Two-Storey Residential Exterior",
     category: "3d",
     label: "3D Modeling & Rendering",
     description: "Modern minimalist residential exterior visualization featuring glass balcony railings, wood accents, perimeter fencing, carport, landscaping, and daytime and nighttime perspectives.",
     images: [
-        "residential-3d-03.webp",
-        "residential-3d-01.webp",
-        "residential-3d-02.webp",
-        "residential-3d-04.webp",
-        "residential-3d-05.webp",
-        "residential-3d-06.webp",
-        "residential-3d-07.webp"
+        "residential-3d-03.jpg",
+        "residential-3d-01.jpg",
+        "residential-3d-02.jpg",
+        "residential-3d-04.jpg",
+        "residential-3d-05.jpg",
+        "residential-3d-06.jpg",
+        "residential-3d-07.jpg"
     ]
 },
 
